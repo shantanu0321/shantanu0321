@@ -20,7 +20,7 @@ I’m an aspiring Cybersecurity student focused on Offensive security, Web, appl
 
 
 
-### 🚀 What I’m Working On
+## 🚀 What I’m Working On
 
 🔐 Vulnerability Assessment & Penetration Testing
 
@@ -32,7 +32,7 @@ I’m an aspiring Cybersecurity student focused on Offensive security, Web, appl
 
 ---
 
-### 🧰 Tech & Tools I Use
+## 🧰 Tech & Tools I Use
 
 **Cybersecurity & Pentesting**
 
@@ -58,17 +58,8 @@ I’m an aspiring Cybersecurity student focused on Offensive security, Web, appl
 
 ---
 
-### 🎯 Current Goals
 
-- Become a Security Analyst / Penetration Tester
-
-- Build advanced offensive security labs and reports
-
-- Become best CEH globally.
-
----
-
-### 💬 Connect with Me
+## 💬 Connect with Me
 
 📩 Email: vshantanu90@gmail.com
 
