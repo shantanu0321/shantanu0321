@@ -36,11 +36,11 @@ I’m an aspiring Cybersecurity student focused on Offensive security, Web, appl
 
 **Cybersecurity & Pentesting**
 
-   - Kali Linux • Burp Suite • OWASP ZAP
+   - Kali Linux • Splunk • Burp Suite • OWASP ZAP
 
    - Nessus Essentials • Nmap • Metasploit Framework
 
-   - Wireshark • Hydra • Gobuster
+   - Wireshark • Hydra 
 
 **Programming**
 
