@@ -59,14 +59,6 @@ I’m an aspiring Cybersecurity student focused on Offensive security, Web, appl
 ---
 
 
-# 💬 Connect with Me
-
-📩 Email: vshantanu90@gmail.com
-
-📘 LinkedIn: https://www.linkedin.com/in/shantanu-raj-verma/
-
-
- ---
 
  ## ⭐ Support My Work
  
